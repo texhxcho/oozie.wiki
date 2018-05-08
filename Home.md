@@ -38,7 +38,7 @@ SUSPENDED --> RUNNING | KILLED
 - /etc/hosts 에 127.0.0.1 로 도메인 등록
 - 127.0.0.1:8888 로 접근하여 Ambari 로 들어가서 admin/hadoop 로 로그인
 - Oozie > config > Custom oozie-site > 하단의 Add Property 를 클릭해 > oozie.processing.timezone=GMT+0900 설정 
-- ssh root@127.0.0.1  / hadoop 으로 접속
+- ssh root@127.0.0.1:2222  / hadoop 으로 접속
 - 실습파일인 stage_data.zip 을 unzip 으로 압축을 푼후 다음 명령으로 hdfs 에 / 에 저장
 ~~~
 unzip stage_data.zip
