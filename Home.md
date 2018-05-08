@@ -43,6 +43,7 @@ SUSPENDED --> RUNNING | KILLED
 ~~~
 unzip stage_data.zip
 hadoop fs -put stage_data /
+hadoop fs -ls /stage_data
 ~~~
 
 
