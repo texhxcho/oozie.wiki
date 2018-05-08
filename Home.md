@@ -114,3 +114,9 @@ cd /usr/hdp/current/oozie-server/ bin/oozie-setup.sh prepare-war
 
 ### lecture 1 실습
 - https://github.com/teddyPark/oozielecture/blob/master/lecture_01
+
+#### timezone 설정
+~~~
+oozie jobs -timezone=Asia/Seoul
+export OOZIE_TIMEZONE=Asia/Seoul
+~~~
