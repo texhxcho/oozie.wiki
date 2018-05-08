@@ -104,8 +104,8 @@ cd /usr/hdp/current/oozie-server/ bin/oozie-setup.sh prepare-war
 
 
 ### Hive Partition
-− Hive 는 파일 기반 테이블 구조로 file 전체를 검색해야 하는 약점이 존재함.
-− 이를 물리적(Directory)으로 나누어서 성능을 개선함
+- Hive 는 파일 기반 테이블 구조로 file 전체를 검색해야 하는 약점이 존재함.
+- 이를 물리적(Directory)으로 나누어서 성능을 개선함
 - 일반적으로 DB 는 테이블을 생성한 후 insert 하게 되는데, HIVE 는 파일을 저장한 후 나중에 META 정보를 기반으로 조회하는 방식을 사용한다.
 ![](http://files.cloudera.com.s3.amazonaws.com/images/Blog_Images/image1-neauro-rat-hadoop-blog.png)
 
