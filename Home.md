@@ -120,3 +120,10 @@ cd /usr/hdp/current/oozie-server/ bin/oozie-setup.sh prepare-war
 oozie jobs -timezone=Asia/Seoul
 export OOZIE_TIMEZONE=Asia/Seoul
 ~~~
+
+### lecture 2 실습
+- https://github.com/teddyPark/oozielecture/blob/master/lecture_02
+- 다음을 지정하고 다시 실행해야 함
+~~~
+oozie job -rerun {job id} -Doozie.wf.rerun.skip.nodes=hive_action_1
+oozie job –configcontent {job id}
