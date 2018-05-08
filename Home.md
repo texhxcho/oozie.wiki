@@ -98,6 +98,8 @@ cd /usr/hdp/current/oozie-server/ bin/oozie-setup.sh prepare-war
 - 거의 사용할 일이 없음, shell / ssh / java / python 코드로 해결 가능함
 
 
+# Oozie Cli
 
+### 
 
 
