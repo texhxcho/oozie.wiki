@@ -2,6 +2,9 @@ Welcome to the oozie wiki!
 
 강사 : 박정인M Metatron Project 담당
 
+# 강의자료
+[강의pdf](https://elicestatic2.azureedge.net/api/file/ccd94094f01042edb3c9e874695cc5a0?sv=2017-04-17&sr=b&rscc=public%2C+max-age%3D10800&rscd=inline%3B+filename%3D%22SKT_Oozie%25EB%25A5%25BC%2520%25ED%2599%259C%25EC%259A%25A9%25ED%2595%259C%2520%2520%25EB%258D%25B0%25EC%259D%25B4%25ED%2584%25B0%2520%25EC%25B2%2598%25EB%25A6%25AC%2520%25EC%258B%25A4%25EC%258A%25B5.pdf%22&rsct=application%2Fpdf&st=2018-05-08T02%3A50%3A00Z&se=2018-05-08T06%3A10%3A00Z&sp=r&spr=https&sig=%2Flc4p%2FdUTfBbaZ1iR7GuHVuk6aDVlff5Z7VUTWeiSls%3D&filename=SKT_Oozie%EB%A5%BC+%ED%99%9C%EC%9A%A9%ED%95%9C++%EB%8D%B0%EC%9D%B4%ED%84%B0+%EC%B2%98%EB%A6%AC+%EC%8B%A4%EC%8A%B5.pdf)
+
 # Oozie 란
 - Wokrflow Schedule 시스템
 - Wokrflow 자동화를 위한 Tool
