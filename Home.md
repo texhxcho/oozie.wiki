@@ -82,7 +82,20 @@ cd /usr/hdp/current/oozie-server/ bin/oozie-setup.sh prepare-war
 - oozie 설정 파일은 모드 HDFS 상에 있어야 햠
 - 실제 동작시엔 remote 의 Data Node 에 복사되어 실행된다고 보면 됨
 
+### Sqoop action
+- RDBMS 에서 데이터 가져올때 용이함
 
+### distcp
+- 분삭 copy 명령어
+- IBK 의 경우, 수집과 분석 Cluster 를 별도로 관리했었다, 이럴때 distcp 명령어를 사용하면 된다.
+
+### Spark Action
+- Spark Application 을 실행함
+
+### Custom Action
+- 직접 사용자가 만들수 있는 Action
+- org.apache.oozie.ActionExecutor 를 override 해서 구현
+- 거의 사용할 일이 없음, shell / ssh / java / python 코드로 해결 가능함
 
 
 
