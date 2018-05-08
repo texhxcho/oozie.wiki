@@ -109,3 +109,5 @@ cd /usr/hdp/current/oozie-server/ bin/oozie-setup.sh prepare-war
 - 일반적으로 DB 는 테이블을 생성한 후 insert 하게 되는데, HIVE 는 파일을 저장한 후 나중에 META 정보를 기반으로 조회하는 방식을 사용한다.
 ![](http://files.cloudera.com.s3.amazonaws.com/images/Blog_Images/image1-neauro-rat-hadoop-blog.png)
 
+### lecture 1 실습
+- https://github.com/teddyPark/oozielecture/blob/master/lecture_01
