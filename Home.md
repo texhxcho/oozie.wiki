@@ -14,4 +14,30 @@ Welcome to the oozie wiki!
 - lib/..
 - /usr/oozie/share/lib
 
+## Architecture
+* Oozie 의 가장 큰 장점은 Coodinator 와 Bundle 기능이다 당연희 workflow 는 기본이고
+
+### 사례 공유
+IBM 테이블 200 여개를 하나의 workflow 를 가지고 200여개의 Coodinator 를 가지고 실행할 수 있다
+이걸 한번에 묶어서 실행할수 있게 하는게 Bundle 임 
+
+- 언제 어떻게 어떤 주기로 할거야? Coodinator 임
+- workflow 안에 각각의 job.properties 가 있다
+- 기본적으로 workflow.xml 과 job.properties 로 실행된다
+
+~~~
+--> PREP
+PREP --> RUNNING | KILLED
+RUNNING --> SUSPENDED | SUCCEEDED | KILLED | FAILED
+SUSPENDED --> RUNNING | KILLED
+~~~
+
+* Apache Bigtop Repo 를 활용하는 방법도 있음
+
+## 실습
+- /etc/hosts 에 127.0.0.1 로 도메인 등록
+- 127.0.0.1:8888 로 접근하여 Ambari 로 들어가서 admin/hadoop 로 로그인
+- Oozie > config > Custom oozie-site > 하단의 Add Property 를 클릭해 > oozie.processing.timezone=GMT+0900 설정 
+
+
 
