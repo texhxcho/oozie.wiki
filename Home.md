@@ -35,6 +35,7 @@ SUSPENDED --> RUNNING | KILLED
 * Apache Bigtop Repo 를 활용하는 방법도 있음
 
 ## 실습
+- 실습용 hortonworks sandox 다운로드 : https://ko.hortonworks.com/downloads/#sandbox
 - /etc/hosts 에 127.0.0.1 로 도메인 등록
 - 127.0.0.1:8888 로 접근하여 Ambari 로 들어가서 admin/hadoop 로 로그인
 - Oozie > config > Custom oozie-site > 하단의 Add Property 를 클릭해 > oozie.processing.timezone=GMT+0900 설정 
