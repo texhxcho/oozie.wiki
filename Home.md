@@ -57,8 +57,13 @@ IBK 의 BigData 는 걍 자기네가 BigData 를 한다는 것 자체가 마케�
 데이터에 대한 분석보다는 BigData 시스템 구축에만 더 관심이 많고, 그데이터를 모으는데만 관심이 많음
 T map 운전습관 점수를 빨리 계산하기 위한 시스템 구축중임
 
-~~~
 
+### extjs library 추가
+- oozie 는 기본적으로 WEB UI 가 없으나 모니터링 용으로 ext.js 를 사용함
+- job 의 실행결과 정도를 보는데 사용함
+~~~
+cp ext-2.2.zip /usr/hdp/current/oozie-server/libext/.
+cd /usr/hdp/current/oozie-server/ bin/oozie-setup.sh prepare-war
 ~~~
 
 
