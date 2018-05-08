@@ -78,5 +78,13 @@ cp ext-2.2.zip /usr/hdp/current/oozie-server/libext/.
 cd /usr/hdp/current/oozie-server/ bin/oozie-setup.sh prepare-war
 ~~~
 
+## Workflow
+- oozie 설정 파일은 모드 HDFS 상에 있어야 햠
+- 실제 동작시엔 remote 의 Data Node 에 복사되어 실행된다고 보면 됨
+
+
+
+
+
 
 
